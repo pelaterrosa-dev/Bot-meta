@@ -68,9 +68,9 @@ const fullSamplesFlow = addKeyword<Provider, Database>(['samples', utils.setEven
 const main = async () => {
     const adapterFlow = createFlow([welcomeFlow, registerFlow, fullSamplesFlow])
     const adapterProvider = createProvider(Provider, {
-        jwtToken: 'jwtToken',
-        numberId: 'numberId',
-        verifyToken: 'verifyToken',
+        jwtToken: 'EAAQ3MZB6rfIUBTfIz5ugdbl4qe4zmR4FViFPxPqKQWeGxZCn44oi4M0uAnG4VnsAcbLxuyEFAft4krgRfF6O9nVsjEeVBgttf9i3TPDl4zsfRrwHZAK9TZAdckWVjYQgvKzlvslCwnYJkaDPXf0dwwUHtn2yntmevI1UJgjpldBn2l6nArGhhZCa3mdGQYKuEyoSddPbzl3HtTXYug7OZA5MWw035tvDAe6UyRkqoloKTZBKusKuJej',
+        numberId: '1565621743294633',
+        verifyToken: 'clave',
         version: 'v18.0'
         // Optional: enable inbound WhatsApp Business voice calls (WebRTC/SDP + STT/TTS)
         // enableVoiceCalls: true,

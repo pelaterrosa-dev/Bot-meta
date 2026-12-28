@@ -12,6 +12,7 @@ output: {
 plugins: [
     typescript({
         tsconfig: './tsconfig.json',
+        include: ['*.ts', '**/*.ts'],
         clean: true,
         check: true,
         tsconfigOverride: {
